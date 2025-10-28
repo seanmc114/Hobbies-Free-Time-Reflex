@@ -18,20 +18,139 @@
   const GLOBAL_CHEATS_KEY = "tqplus:v3:globalCheats";
 
   // ===================== DATA (present-based for all tenses) =====================
-  const PRESENT = {
-    1:[{en:"Who?",es:"¿Quién?"},{en:"What?",es:"¿Qué?"},{en:"Where?",es:"¿Dónde?"},{en:"When?",es:"¿Cuándo?"},{en:"Why?",es:"¿Por qué?"},{en:"How?",es:"¿Cómo?"},{en:"Which?",es:"¿Cuál?"},{en:"Whose?",es:"¿De quién?"},{en:"How many?",es:"¿Cuántos?"},{en:"How much?",es:"¿Cuánto?"},{en:"From where?",es:"¿De dónde?"},{en:"To where?",es:"¿Adónde?"},{en:"Since when?",es:"¿Desde cuándo?"},{en:"Until when?",es:"¿Hasta cuándo?"},{en:"How often?",es:"¿Con qué frecuencia?"},{en:"How old?",es:"¿Cuántos años?"}],
-    2:[{en:"Who is it?",es:"¿Quién es?"},{en:"What is it?",es:"¿Qué es?"},{en:"Where are you?",es:"¿Dónde estás?"},{en:"When is it?",es:"¿Cuándo es?"},{en:"Why is it cold?",es:"¿Por qué hace frío?"},{en:"How are you?",es:"¿Cómo estás?"},{en:"Which one?",es:"¿Cuál?"},{en:"Whose book is it?",es:"¿De quién es el libro?"},{en:"How many students?",es:"¿Cuántos estudiantes?"},{en:"How much money?",es:"¿Cuánto dinero?"},{en:"Where is it?",es:"¿Dónde está?"},{en:"When do we meet?",es:"¿Cuándo nos vemos?"}],
-    3:[{en:"Who are you?",es:"¿Quién eres?"},{en:"What do you want?",es:"¿Qué quieres?"},{en:"Where do you live?",es:"¿Dónde vives?"},{en:"When do you study?",es:"¿Cuándo estudias?"},{en:"Why are you here?",es:"¿Por qué estás aquí?"},{en:"How do you feel?",es:"¿Cómo te sientes?"},{en:"Which is your house?",es:"¿Cuál es tu casa?"},{en:"Whose idea is it?",es:"¿De quién es la idea?"},{en:"How many brothers do you have?",es:"¿Cuántos hermanos tienes?"},{en:"How much water do you drink?",es:"¿Cuánta agua bebes?"}],
-    4:[{en:"Who is your teacher?",es:"¿Quién es tu profesor?"},{en:"What time is it?",es:"¿Qué hora es?"},{en:"Where do you work?",es:"¿Dónde trabajas?"},{en:"When do you sleep?",es:"¿Cuándo duermes?"},{en:"Why are you sad?",es:"¿Por qué estás triste?"},{en:"How do you learn?",es:"¿Cómo aprendes?"},{en:"Which subject do you like?",es:"¿Qué asignatura te gusta?"},{en:"Whose car is this?",es:"¿De quién es este coche?"},{en:"How many friends do you have?",es:"¿Cuántos amigos tienes?"},{en:"How long is the class?",es:"¿Cuánto dura la clase?"}],
-    5:[{en:"Who are they?",es:"¿Quiénes son ellos?"},{en:"What are you doing?",es:"¿Qué haces?"},{en:"Where are you going?",es:"¿Adónde vas?"},{en:"When do you arrive?",es:"¿Cuándo llegas?"},{en:"Why are you late?",es:"¿Por qué llegas tarde?"},{en:"How do you know?",es:"¿Cómo sabes?"},{en:"Which one do you prefer?",es:"¿Cuál prefieres?"},{en:"Whose idea is that?",es:"¿De quién es esa idea?"},{en:"How many languages do you speak?",es:"¿Cuántos idiomas hablas?"},{en:"How much time do we have?",es:"¿Cuánto tiempo tenemos?"}],
-    6:[{en:"Who helps you?",es:"¿Quién te ayuda?"},{en:"What do you need?",es:"¿Qué necesitas?"},{en:"Where is your house?",es:"¿Dónde está tu casa?"},{en:"When do you eat lunch?",es:"¿Cuándo almuerzas?"},{en:"Why do you study Spanish?",es:"¿Por qué estudias español?"},{en:"How do you get to school?",es:"¿Cómo llegas a la escuela?"},{en:"Which class are you in?",es:"¿En qué clase estás?"},{en:"Whose turn is it?",es:"¿De quién es el turno?"},{en:"How many pets do you have?",es:"¿Cuántas mascotas tienes?"},{en:"How much does it cost?",es:"¿Cuánto cuesta?"}],
-    7:[{en:"Who helps you at home?",es:"¿Quién te ayuda en casa?"},{en:"What do you eat for breakfast?",es:"¿Qué desayunas?"},{en:"Where do you go on weekends?",es:"¿Adónde vas los fines de semana?"},{en:"When do you wake up?",es:"¿Cuándo te despiertas?"},{en:"Why do you run?",es:"¿Por qué corres?"},{en:"How do you feel today?",es:"¿Cómo te sientes hoy?"},{en:"Which movie do you like?",es:"¿Qué película te gusta?"},{en:"Whose phone is this?",es:"¿De quién es este teléfono?"},{en:"How many hours do you study?",es:"¿Cuántas horas estudias?"},{en:"How much homework do you have?",es:"¿Cuánta tarea tienes?"}],
-    8:[{en:"Who is calling?",es:"¿Quién llama?"},{en:"What are they doing?",es:"¿Qué hacen?"},{en:"Where do you go every day?",es:"¿Adónde vas cada día?"},{en:"When do you finish work?",es:"¿Cuándo terminas el trabajo?"},{en:"Why are you tired?",es:"¿Por qué estás cansado?"},{en:"How do you travel to school?",es:"¿Cómo viajas a la escuela?"},{en:"Which color do you like?",es:"¿Qué color te gusta?"},{en:"Whose bag is that?",es:"¿De quién es esa bolsa?"},{en:"How many people live here?",es:"¿Cuántas personas viven aquí?"},{en:"How much water do you drink every day?",es:"¿Cuánta agua bebes cada día?"}],
-    9:[{en:"Who opens the door?",es:"¿Quién abre la puerta?"},{en:"What do you say?",es:"¿Qué dices?"},{en:"Where do you go after class?",es:"¿Adónde vas después de clase?"},{en:"When do you arrive at school?",es:"¿Cuándo llegas a la escuela?"},{en:"Why do you leave early?",es:"¿Por qué te vas temprano?"},{en:"How do you do it?",es:"¿Cómo lo haces?"},{en:"Which car do you choose?",es:"¿Qué coche eliges?"},{en:"Whose shoes are these?",es:"¿De quién son estos zapatos?"},{en:"How many students pass?",es:"¿Cuántos estudiantes aprueban?"},{en:"How much milk do you drink?",es:"¿Cuánta leche bebes?"}],
-    10:[{en:"Who are you waiting for?",es:"¿A quién esperas?"},{en:"What are you thinking about?",es:"¿En qué piensas?"},{en:"Where do you want to go?",es:"¿Adónde quieres ir?"},{en:"When do you return home?",es:"¿Cuándo vuelves a casa?"},{en:"Why are you here?",es:"¿Por qué estás aquí?"},{en:"How do you learn so much?",es:"¿Cómo aprendes tanto?"},{en:"Which of these do you prefer?",es:"¿Cuál de estos prefieres?"},{en:"Whose turn is it to cook?",es:"¿De quién es el turno de cocinar?"},{en:"How many books do you read?",es:"¿Cuántos libros lees?"},{en:"How much time do we have?",es:"¿Cuánto tiempo tenemos?"}]
-  };
-  const deepCopy = obj => JSON.parse(JSON.stringify(obj));
-  const DATASETS = { Present: PRESENT, Past: deepCopy(PRESENT), Future: deepCopy(PRESENT) };
+  // GAME 4 — Hobbies & Free Time (Reflexive verbs + Connector: sin embargo)
+// Direction: English -> Spanish
+// Rules applied:
+// - Only final ? is used in answers (no inverted ¿)
+// - Accents required
+// - Pronouns not required EXCEPT "usted" must appear when marked (formal)
+// - Connector for Game 4 appears: "sin embargo"
+
+const PRESENT = {
+  1: [
+    { en: "I like music", es: "Me gusta la música" },
+    { en: "I like sport", es: "Me gusta el deporte" },
+    { en: "I read books", es: "Leo libros" },
+    { en: "I watch films", es: "Veo películas" },
+    { en: "I play football", es: "Juego al fútbol" },
+    { en: "I play the guitar", es: "Toco la guitarra" },
+    { en: "I go to the park", es: "Voy al parque" },
+    { en: "I listen to music", es: "Escucho música" },
+    { en: "I cook at home", es: "Cocino en casa" },
+    { en: "My hobby is reading", es: "Mi afición es leer" }
+  ],
+  2: [
+    { en: "I like the cinema", es: "Me gusta el cine" },
+    { en: "I like swimming", es: "Me gusta la natación" },
+    { en: "I do not like horror films", es: "No me gustan las películas de terror" },
+    { en: "I draw and paint", es: "Dibujo y pinto" },
+    { en: "I go for a walk", es: "Doy un paseo" },
+    { en: "Do you like reading?", es: "Te gusta leer?" },
+    { en: "Do you play an instrument?", es: "Tocas un instrumento?" },
+    { en: "Do you like sport? (formal)", es: "Practica usted deporte?" },
+    { en: "My friend Ana dances", es: "Mi amiga Ana baila" },
+    { en: "Juan plays chess", es: "Juan juega al ajedrez" }
+  ],
+  3: [
+    { en: "I relax at home", es: "Me relajo en casa" },
+    { en: "I get bored sometimes", es: "Me aburro a veces" },
+    { en: "I enjoy quiet music", es: "Disfruto la música tranquila" },
+    { en: "I like football, however I prefer basketball", es: "Me gusta el fútbol, sin embargo prefiero el baloncesto" },
+    { en: "I do not watch TV at night", es: "No veo la televisión por la noche" },
+    { en: "Do you relax with music?", es: "Te relajas con la música?" },
+    { en: "Do you rest on Sundays? (formal)", es: "Descansa usted los domingos?" },
+    { en: "My friends and I play cards", es: "Mis amigos y yo jugamos a las cartas" },
+    { en: "I go out for coffee", es: "Salgo a tomar un café" },
+    { en: "I prefer simple plans", es: "Prefiero planes sencillos" }
+  ],
+  4: [
+    { en: "I train at the gym", es: "Me entreno en el gimnasio" },
+    { en: "I have fun with my friends", es: "Me divierto con mis amigos" },
+    { en: "I rest after school", es: "Me descanso después del colegio" },
+    { en: "I read in the library, however I study at home", es: "Leo en la biblioteca, sin embargo estudio en casa" },
+    { en: "I do not waste time", es: "No pierdo el tiempo" },
+    { en: "Do you get bored easily?", es: "Te aburres fácilmente?" },
+    { en: "Do you relax with a book? (formal)", es: "Se relaja usted con un libro?" },
+    { en: "María skates in the park", es: "María patina en el parque" },
+    { en: "Pablo plays the piano", es: "Pablo toca el piano" },
+    { en: "I enjoy cooking simple meals", es: "Disfruto cocinar comidas sencillas" }
+  ],
+  5: [
+    { en: "I get up early to go running", es: "Me levanto temprano para salir a correr" },
+    { en: "I meet friends to play basketball", es: "Quedo con amigos para jugar al baloncesto" },
+    { en: "I do not go out during exams", es: "No salgo durante los exámenes" },
+    { en: "I relax with a film, however I prefer reading", es: "Me relajo con una película, sin embargo prefiero leer" },
+    { en: "I learn new recipes", es: "Aprendo recetas nuevas" },
+    { en: "Do you get nervous in competitions?", es: "Te pones nervioso en las competiciones?" },
+    { en: "Do you train every day? (formal)", es: "Se entrena usted cada día?" },
+    { en: "My friends play volleyball", es: "Mis amigos juegan al voleibol" },
+    { en: "I take photos in my free time", es: "Saco fotos en mi tiempo libre" },
+    { en: "I go cycling in the morning", es: "Voy en bici por la mañana" }
+  ],
+  6: [
+    { en: "I stretch before sport", es: "Me estiro antes del deporte" },
+    { en: "I get tired after training", es: "Me canso después del entrenamiento" },
+    { en: "I calm down with classical music", es: "Me calmo con música clásica" },
+    { en: "I like team sports, however I also walk alone", es: "Me gustan los deportes de equipo, sin embargo también camino solo" },
+    { en: "I do not eat junk food after the gym", es: "No como comida basura después del gimnasio" },
+    { en: "Do you have fun at the weekend?", es: "Te diviertes el fin de semana?" },
+    { en: "Do you rest enough? (formal)", es: "Descansa usted lo suficiente?" },
+    { en: "Ana plays the violin", es: "Ana toca el violín" },
+    { en: "We play board games", es: "Jugamos a juegos de mesa" },
+    { en: "I practise reading every day", es: "Practico la lectura cada día" }
+  ],
+  7: [
+    { en: "I concentrate when I read", es: "Me concentro cuando leo" },
+    { en: "I disconnect with a walk", es: "Me desconecto con un paseo" },
+    { en: "I sign up for a sports club", es: "Me apunto a un club deportivo" },
+    { en: "I prefer the cinema, however tickets are expensive", es: "Prefiero el cine, sin embargo las entradas son caras" },
+    { en: "I do not go out late on school nights", es: "No salgo tarde entre semana" },
+    { en: "Do you get stressed before a match?", es: "Te estresas antes de un partido?" },
+    { en: "Do you relax with yoga? (formal)", es: "Se relaja usted con el yoga?" },
+    { en: "We go hiking in the mountains", es: "Hacemos senderismo en la montaña" },
+    { en: "I improve with practice", es: "Mejoro con la práctica" },
+    { en: "I enjoy simple plans", es: "Disfruto planes sencillos" }
+  ],
+  8: [
+    { en: "I organise my free time", es: "Organizo mi tiempo libre" },
+    { en: "I stay at home to rest", es: "Me quedo en casa para descansar" },
+    { en: "I sign up for dance classes", es: "Me apunto a clases de baile" },
+    { en: "I cook, however I prefer eating out sometimes", es: "Cocino, sin embargo prefiero comer fuera a veces" },
+    { en: "I do not spend all day on screens", es: "No paso todo el día en pantallas" },
+    { en: "Do you get bored at the cinema?", es: "Te aburres en el cine?" },
+    { en: "Do you train at the gym? (formal)", es: "Se entrena usted en el gimnasio?" },
+    { en: "María and Juan play tennis", es: "María y Juan juegan al tenis" },
+    { en: "I learn new songs on the guitar", es: "Aprendo canciones nuevas en la guitarra" },
+    { en: "I relax with a hot chocolate", es: "Me relajo con un chocolate caliente" }
+  ],
+  9: [
+    { en: "I focus on balance in my free time", es: "Me centro en el equilibrio en mi tiempo libre" },
+    { en: "I rest to recover energy", es: "Descanso para recuperar energía" },
+    { en: "I train three times a week", es: "Me entreno tres veces a la semana" },
+    { en: "I like reading, however I also write stories", es: "Me gusta leer, sin embargo también escribo cuentos" },
+    { en: "I do not cancel plans at the last minute", es: "No cancelo planes a última hora" },
+    { en: "Do you disconnect with nature?", es: "Te desconectas con la naturaleza?" },
+    { en: "Do you concentrate with instrumental music? (formal)", es: "Se concentra usted con música instrumental?" },
+    { en: "We go to the swimming pool", es: "Vamos a la piscina" },
+    { en: "I prepare healthy snacks", es: "Preparo tentempiés saludables" },
+    { en: "I enjoy time with friends", es: "Disfruto el tiempo con amigos" }
+  ],
+  10: [
+    { en: "I manage my free time well", es: "Gestiono bien mi tiempo libre" },
+    { en: "I relax with reading every night", es: "Me relajo con la lectura cada noche" },
+    { en: "I sign up for new challenges", es: "Me apunto a nuevos retos" },
+    { en: "I prefer quality plans, however I stay flexible", es: "Prefiero planes de calidad, sin embargo me mantengo flexible" },
+    { en: "I do not forget to rest", es: "No olvido descansar" },
+    { en: "Do you enjoy concerts?", es: "Disfrutas los conciertos?" },
+    { en: "Do you rest on Saturdays? (formal)", es: "Descansa usted los sábados?" },
+    { en: "We practise sport together", es: "Practicamos deporte juntos" },
+    { en: "I improve little by little", es: "Mejoro poco a poco" },
+    { en: "I enjoy a simple life", es: "Disfruto una vida sencilla" }
+  ]
+};
+
+const deepCopy = obj => JSON.parse(JSON.stringify(obj));
+const DATASETS = { Present: PRESENT, Past: deepCopy(PRESENT), Future: deepCopy(PRESENT) };
 
   // ===================== Global cheats =====================
   const clampCheats = n => Math.max(0, Math.min(GLOBAL_CHEATS_MAX, n|0));
